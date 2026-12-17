@@ -1,0 +1,41 @@
+{
+  "publisherName": {
+    "ar": "اسم الناشر",
+    "en": "Publisher Name"
+  },
+  "tagline": {
+    "ar": "أفكار تتحول إلى تطبيقات مفيدة وتجارب ممتعة.",
+    "en": "Ideas shaped into useful apps and playful experiences."
+  },
+  "description": {
+    "ar": "مطور وناشر مستقل لتطبيقات Android والألعاب الخفيفة، نركز على الوضوح وسهولة الاستخدام وقيمة التجربة.",
+    "en": "An independent Android developer and publisher focused on clarity, ease of use, and meaningful digital experiences."
+  },
+  "shortDescription": {
+    "ar": "تطبيقات وألعاب Android بلمسة إنسانية.",
+    "en": "Android apps and games with a human touch."
+  },
+  "logo": "assets/icons/publisher-mark.svg",
+  "favicon": "assets/icons/favicon.svg",
+  "heroImage": "",
+  "primaryColor": "#c8ff4d",
+  "secondaryColor": "#8b7bff",
+  "accentColor": "#76e4ff",
+  "defaultLanguage": "ar",
+  "contact": {
+    "email": "",
+    "phone": "",
+    "address": "",
+    "website": ""
+  },
+  "socialLinks": {
+    "x": "",
+    "linkedin": "",
+    "instagram": ""
+  },
+  "platforms": {
+    "googlePlayDeveloper": "",
+    "admob": "https://admob.google.com/",
+    "privacyPolicy": "privacy-policy.html"
+  }
+}

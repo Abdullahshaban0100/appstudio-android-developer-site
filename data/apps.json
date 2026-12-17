@@ -1,0 +1,15 @@
+[
+  {
+    "id": "fitnah-mathbrain",
+    "name": { "ar": "فِطنة: تحدي الرياضيات", "en": "Fitnah: Math Challenge" },
+    "packageId": "com.fitnah.mathbrain",
+    "icon": "assets/icons/fitnah.svg",
+    "category": { "ar": "تعليم / لعبة رياضيات", "en": "Education / Mathematics Game" },
+    "description": {
+      "ar": "تجربة تفاعلية لتحديات الرياضيات وتنمية مهارات التفكير والحساب.",
+      "en": "An interactive experience for mathematical challenges and sharper thinking and calculation skills."
+    },
+    "status": { "ar": "متاح على Google Play", "en": "Available on Google Play" },
+    "playUrl": "https://play.google.com/store/apps/details?id=com.fitnah.mathbrain"
+  }
+]

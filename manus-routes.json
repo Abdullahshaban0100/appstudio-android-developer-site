@@ -1,0 +1,6 @@
+{
+  "routes": [
+    { "path": "/", "title": "Premium App Studio" },
+    { "path": "/privacy-policy.html", "title": "Privacy Policy" }
+  ]
+}
