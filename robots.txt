@@ -1,4 +1,11 @@
+
 User-agent: *
 Allow: /
 
-Sitemap: /sitemap.xml
+User-agent: Google-adstxt
+Disallow:
+
+User-agent: Mediapartners-Google
+Disallow:
+
+Sitemap: https://abdullahshaban-developer-site.vercel.app/sitemap.xml
