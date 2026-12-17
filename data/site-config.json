@@ -1,19 +1,19 @@
 {
   "publisherName": {
-    "ar": "اسم الناشر",
-    "en": "Publisher Name"
+    "ar": "عبدالله شعبان",
+    "en": "ِAbdullah shaban"
   },
   "tagline": {
-    "ar": "أفكار تتحول إلى تطبيقات مفيدة وتجارب ممتعة.",
-    "en": "Ideas shaped into useful apps and playful experiences."
+    "ar": "تطبيقات Android وألعاب تعليمية تُبنى بعناية.",
+    "en": "Android applications and educational games, built with care."
   },
   "description": {
-    "ar": "مطور وناشر مستقل لتطبيقات Android والألعاب الخفيفة، نركز على الوضوح وسهولة الاستخدام وقيمة التجربة.",
-    "en": "An independent Android developer and publisher focused on clarity, ease of use, and meaningful digital experiences."
+    "ar": "مطور Android مستقل يطوّر تطبيقات وألعابًا رقمية تركز على وضوح الفكرة وسهولة الاستخدام.",
+    "en": "An independent Android developer creating apps and games with a focus on clear ideas and easy-to-use experiences."
   },
   "shortDescription": {
-    "ar": "تطبيقات وألعاب Android بلمسة إنسانية.",
-    "en": "Android apps and games with a human touch."
+    "ar": "مطور مستقل لتطبيقات وألعاب Android.",
+    "en": "An independent Android developer and publisher."
   },
   "logo": "assets/icons/publisher-mark.svg",
   "favicon": "assets/icons/favicon.svg",
@@ -23,8 +23,12 @@
   "accentColor": "#76e4ff",
   "defaultLanguage": "ar",
   "contact": {
-    "email": "",
-    "phone": "",
+    "email": "abdullahshaban011@gmail.com",
+    "phone": "+201104189619",
+    "country": {
+      "ar": "مصر",
+      "en": "Egypt"
+    },
     "address": "",
     "website": ""
   },
@@ -34,8 +38,11 @@
     "instagram": ""
   },
   "platforms": {
-    "googlePlayDeveloper": "",
+    "googlePlayDeveloper": "https://play.google.com/store/apps/developer?id=%D9%90Abdullah+shaban",
+    "googlePlayApp": "https://play.google.com/store/apps/details?id=com.fitnah.mathbrain",
     "admob": "https://admob.google.com/",
-    "privacyPolicy": "privacy-policy.html"
-  }
+    "privacyPolicy": "privacy-policy.html",
+    "appPrivacyPolicy": "https://sites.google.com/view/fitnah/%D8%A7%D9%84%D8%B5%D9%81%D8%AD%D8%A9%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9"
+  },
+  "verifiedSource": "https://play.google.com/store/apps/details?id=com.fitnah.mathbrain&hl=en"
 }

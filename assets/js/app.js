@@ -60,7 +60,8 @@ function renderApps() {
 }
 
 function row(labelKey, icon, content) {
-  return `<div class="info-row"><div class="info-label"><span class="info-icon">${icon}</span><span>${esc(t(labelKey))}</span></div><div class="info-value">${content || `<span class="info-empty">${esc(t('developer.unavailable'))}</span>`}</div></div>`;
+  if (!content) return '';
+  return `<div class="info-row"><div class="info-label"><span class="info-icon">${icon}</span><span>${esc(t(labelKey))}</span></div><div class="info-value">${content}</div></div>`;
 }
 
 function renderDeveloperInfo() {
@@ -70,11 +71,12 @@ function renderDeveloperInfo() {
   const link = (url, label) => url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label || url)}</a>` : '';
   const email = contact.email ? `<a href="mailto:${esc(contact.email)}">${esc(contact.email)}</a>` : '';
   const phone = contact.phone ? `<a href="tel:${esc(contact.phone.replace(/\s+/g, ''))}">${esc(contact.phone)}</a>` : '';
+  const country = valueFor(contact.country);
   target.innerHTML = [
     row('developer.name', 'ID', esc(valueFor(state.config.publisherName))),
     row('developer.email', '@', email), row('developer.phone', 'TEL', phone),
-    row('developer.address', '⌖', esc(contact.address)), row('developer.website', '↗', link(contact.website)),
-    row('developer.profile', 'GP', link(platforms.googlePlayDeveloper))
+    row('developer.country', 'EG', esc(country)), row('developer.address', '⌖', esc(contact.address)),
+    row('developer.website', '↗', link(contact.website)), row('developer.profile', 'GP', link(platforms.googlePlayDeveloper))
   ].join('');
 }
 
