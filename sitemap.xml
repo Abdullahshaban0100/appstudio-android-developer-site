@@ -1,7 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Replace YOUR-FREE-DOMAIN after publishing on Cloudflare Pages, GitHub Pages, Netlify, or Vercel. -->
-  <url><loc>https://YOUR-FREE-DOMAIN/</loc></url>
-  <url><loc>https://YOUR-FREE-DOMAIN/privacy-policy.html</loc></url>
-  <url><loc>https://YOUR-FREE-DOMAIN/app-ads.txt</loc></url>
+  <url>
+    <loc>https://abdullahshaban-developer-site.vercel.app/</loc>
+  </url>
+  <url>
+    <loc>https://abdullahshaban-developer-site.vercel.app/privacy-policy.html</loc>
+  </url>
+  <url>
+    <loc>https://abdullahshaban-developer-site.vercel.app/app-ads.txt</loc>
+  </url>
 </urlset>
